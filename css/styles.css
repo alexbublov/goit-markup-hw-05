@@ -491,7 +491,7 @@ img {
   outline: none;
   padding-left: 16px;
   box-shadow: 0px 4px 4px rgba(0, 0, 0, 0.15);
-  
+
   transition: border 250ms cubic-bezier(0.4, 0, 0.2, 1);
 }
 
@@ -725,7 +725,7 @@ img {
   transition: background-color 250ms cubic-bezier(0.4, 0, 0.2, 1), border 250ms cubic-bezier(0.4, 0, 0.2, 1), fill 250ms cubic-bezier(0.4, 0, 0.2, 1);
 }
 
-.contacts-checkbox:checked .modal-checkbox-icon {
+.contacts-checkbox:checked + .modal-contacts-checkbox-label .modal-checkbox-icon {
   fill: #f4f4fd;
   background-color: #404bbf;
 
